@@ -1,0 +1,8 @@
+{
+  "name": "pixel-vibe",
+  "description": "Les outils de la formation vibe coding PIXEL : installation de l'environnement, brainstorming, maquette, création du projet, fonctionnalités, avancement, démarrage et arrêt, sauvegarde, mise en ligne, dépannage et audit de sécurité.",
+  "version": "0.21.0",
+  "author": {
+    "name": "PIXEL Compétences"
+  }
+}
