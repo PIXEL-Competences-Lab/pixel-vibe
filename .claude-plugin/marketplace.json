@@ -1,0 +1,14 @@
+{
+  "name": "pixel",
+  "owner": {
+    "name": "PIXEL Compétences"
+  },
+  "description": "Plugins de la formation vibe coding PIXEL Compétences.",
+  "plugins": [
+    {
+      "name": "pixel-vibe",
+      "source": "./",
+      "description": "Les outils de la formation vibe coding : installation, projet, maquette, fonctionnalités, avancement, sauvegarde, mise en ligne, dépannage et audit de sécurité."
+    }
+  ]
+}
