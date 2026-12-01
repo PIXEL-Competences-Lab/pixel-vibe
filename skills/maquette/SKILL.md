@@ -24,7 +24,8 @@ tu ne poses aucune question. Français, vouvoiement, réponses courtes.
 3. Affiche la demande **dans un bloc de code**, pour qu'elle se copie d'un clic, puis dis
    seulement :
    « Collez cette demande dans Claude Design, avec votre logo si vous en avez un. Il vous
-   posera d'abord quelques questions : répondez-lui, puis affinez la maquette avec lui.
+   posera d'abord quelques questions et vous demandera vos références (couleurs, liens ou
+   captures d'applis que vous aimez) : répondez-lui, puis affinez la maquette avec lui.
    Quand elle vous plaît, donnez-moi son lien. »
 
 N'écris aucun fichier à ce moment-là.

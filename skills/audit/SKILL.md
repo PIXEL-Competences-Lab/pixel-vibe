@@ -70,18 +70,20 @@ pas, il a pu être copié.
 
 Seulement si Supabase est branché.
 
-1. **Le contrôle officiel de Supabase** (projet relié avec `npx supabase link`) :
-   `npx supabase db advisors --linked`
-   Si l'option est refusée, regarde `npx supabase db advisors --help`. Si la commande échoue
-   (projet pas relié, pas connecté), note « à vérifier » et propose à la personne d'ouvrir
-   **Advisors** › **Security Advisor** sur le site de Supabase et de te dire ce qui s'affiche.
+1. **Le contrôle officiel de Supabase**, avec le connecteur Supabase : `get_advisors`
+   (type `security`) sur le projet de l'appli (retrouve-le avec `list_projects`). Regarde
+   aussi les règles réelles avec `execute_sql`, en lecture seule
+   (`select tablename, policyname, cmd, qual from pg_policies where schemaname = 'public'`).
+   Sans connecteur, note « à vérifier » et propose à la personne d'ouvrir **Advisors** ›
+   **Security Advisor** sur le site de Supabase et de te dire ce qui s'affiche.
    Traduis chaque alerte en mots simples. Les alertes « ERROR » sont 🔴, « WARN » 🟠.
 2. **Les fichiers de `supabase/migrations/`** :
    - chaque `create table` a son `enable row level security` ;
    - chaque table a des règles d'accès (`create policy`) ;
    - une règle ouverte à tous (`using (true)`, `with check (true)`) ou marquée `TEMPORAIRE` :
-     🟠 tant que la base ne contient que des données fictives, 🔴 dès qu'il y a de vraies
-     données ou que l'appli est en ligne ;
+     🟠 tant que l'appli n'est pas en ligne et que les comptes ne sont pas encore faits (c'est
+     l'étape courte prévue juste avant les comptes, même avec de vraies données) ; 🔴 dès que
+     l'appli est en ligne, ou si les comptes existent déjà et que la règle est restée ;
    - les règles des comptes vérifient bien qui est connecté (`auth.uid()`) et son rôle.
 3. **Cacher un bouton ne protège rien.** Si l'appli a des rôles (`role`, `responsable`,
    `admin`… dans `src/`), vérifie que chaque chose réservée à un rôle est aussi bloquée par une

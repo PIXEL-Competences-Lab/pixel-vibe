@@ -10,6 +10,8 @@ Ne dessine rien tout de suite : on va d'abord échanger pour affiner ce que je v
 COMMENT ON TRAVAILLE
 1. Lis tout, puis pose-moi tes questions, une seule à la fois, sur ce qui n'est pas clair
    ou ce qui changerait le design (3 à 5 questions). Attends ma réponse avant la suivante.
+   Demande-moi aussi mes références : mon logo, mes couleurs, et des liens ou des captures
+   d'applis ou de sites dont j'aime le style. Si je n'en ai pas, propose.
 2. Propose-moi 2 ou 3 directions de style, décrites en quelques mots, et attends mon choix.
 3. Dessine le premier écran, puis attends mes remarques avant de faire les suivants.
 

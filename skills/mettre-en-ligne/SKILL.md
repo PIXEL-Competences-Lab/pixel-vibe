@@ -26,7 +26,13 @@ Français, vouvoiement, sans jargon.
 3. `vercel.json` doit exister avec la règle de réécriture (sinon, recharger une page autre que
    l'accueil donnerait une erreur en ligne) :
    `{ "rewrites": [{ "source": "/(.*)", "destination": "/" }] }`. Crée-le s'il manque.
-4. Tout doit être sauvegardé et envoyé sur GitHub (`git status` propre, rien en avance).
+4. **Aucune règle d'accès `TEMPORAIRE`** ne doit rester dans la base : cherche `TEMPORAIRE`
+   dans `supabase/migrations/` et dans les questions ouvertes de `PROJET.md`, et, avec le
+   connecteur Supabase, regarde les règles ouvertes à tous (`get_advisors`, type `security`).
+   S'il en reste une : **ne mets pas en ligne**. Explique en une phrase que les données
+   seraient lisibles par n'importe qui, et propose de faire d'abord les comptes
+   (`/pixel-vibe:nouvelle-fonctionnalite`).
+5. Tout doit être sauvegardé et envoyé sur GitHub (`git status` propre, rien en avance).
    Sinon, déroule la sauvegarde comme dans `/pixel-vibe:sauvegarder`, sur accord.
 
 ## Étape 2 : est-ce déjà en ligne ?
